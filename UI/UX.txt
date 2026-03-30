@@ -1,0 +1,55 @@
+1. Cashier / Store Staff Interface (Mobile POS View)
+This interface prioritizes quick transactions and clear visibility to minimize checkout time.
+
+Main POS Screen (Home):
+
+Top Bar: Search bar to quickly find specific sack types, alongside a small notification bell for any immediate alerts.
+
+
+Product Grid: A clean, two-column grid displaying sack products with large, easily recognizable thumbnail images hosted via Cloudinary. Each card shows the sack name, current stock level, and default price.
+
+Floating Cart Summary: A persistent bottom sheet or Floating Action Button (FAB) showing the current item count and running total, allowing cashiers to monitor the cart without leaving the product grid.
+
+Checkout & Bargaining Screen:
+
+Order Summary: A list of selected items. Tapping an item opens a quick numpad to adjust quantities.
+
+
+Bargaining Module: A dedicated, prominent input field next to the total allowing the cashier to quickly apply flexible bargaining adjustments or manual discounts.
+
+
+Payment Selection: Large tap targets for payment methods: "Cash" or digital options like "GCash / Maya" integrated via PayMongo.
+
+Transaction Success & Receipt Screen:
+
+Confirmation: A clear, green success checkmark.
+
+
+Digital Preview: A preview of the receipt featuring the generated unique QR code for authenticity.
+
+
+Print Action: A primary, high-contrast button to trigger the Android Print Framework for Bluetooth/Wi-Fi receipt printing.
+
+2. Owner / Admin Interface (Live Dashboard)
+This interface focuses on business intelligence, leveraging your switch to Pusher for real-time, WebSocket-driven insights.
+
+Live Overview Screen (The "Command Center"):
+
+Real-Time Metric Cards: Top row cards displaying "Today's Revenue," "Sacks Sold Today," and "Active Customers." These numbers flash and update instantly via Pusher the moment a cashier completes a checkout.
+
+
+Visual Sales Trends: A central area dedicated to a Chart.js line or bar graph showing sales volume throughout the day or week.
+
+Live Activity Feed: A scrolling list at the bottom showing a timestamped feed of digital receipts and transactions as they happen in the store.
+
+Inventory & Alerts Screen:
+
+Critical Alerts Banner: A fixed banner at the top that pushes real-time FCM notifications or Pusher alerts when a specific sack type hits a low-stock threshold.
+
+Inventory Master List: A detailed list of all stock. Includes toggle buttons for quick status updates and options to upload new sack product images.
+
+3. Global UX Considerations
+Color Palette: High contrast for visibility in various lighting conditions inside the store.
+
+
+Offline Capability: Since you are using SQLite for local storage , include a small, unobtrusive "Sync Status" indicator (e.g., a cloud icon) that shows whether the app is currently offline or actively syncing with the Firebase Realtime Database  and Pusher.

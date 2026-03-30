@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Barcelon Store</string>
+    <string name="title_pos">Barcelon Store POS</string>
+    <string name="hint_bargain_discount">Bargain discount</string>
+    <string name="summary_subtotal_default">Subtotal: $0.00</string>
+    <string name="summary_discount_default">Discount: -$0.00</string>
+    <string name="summary_total_default">$0.00</string>
+    <string name="summary_items_default">0 items ready to checkout</string>
+    <string name="summary_subtotal">Subtotal: %1$s</string>
+    <string name="summary_discount">Discount: -%1$s</string>
+    <string name="summary_total">%1$s</string>
+    <string name="summary_items">%1$d items ready to checkout</string>
+    <string name="action_checkout">Checkout</string>
+    <string name="action_increment">+</string>
+    <string name="action_decrement">-</string>
+    <string name="label_price">%1$s</string>
+    <string name="label_stock">In Stock: %1$d</string>
+    <string name="label_item">item</string>
+    <string name="quantity_zero">0</string>
+    <string name="checkout_success">Checkout successful.</string>
+    <string name="error_empty_cart">Cart is empty.</string>
+    <string name="error_invalid_quantity">Invalid quantity for %1$s.</string>
+    <string name="error_exceeds_stock">%1$s exceeds stock.</string>
+    <string name="error_storage">Unable to save checkout. Please try again.</string>
+    <string name="error_unknown">Checkout failed. Please try again.</string>
+</resources>

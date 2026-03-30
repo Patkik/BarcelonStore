@@ -1,0 +1,31 @@
+1. Inventory Management
+The system transitions the store from manual logs to a digital ecosystem, ensuring every sack sold is accounted for in real-time.
+
+Inventory tracking is automated by deducting stock in real-time upon a sale.
+
+The system utilizes Firebase Cloud Messaging (FCM) to send device-level push notifications regarding inventory updates and restock reminders.
+
+Sack product images are managed and hosted using the Cloudinary Upload API.
+
+2. Checkout and Payment Processing
+The checkout process is streamlined with automated price calculation, which includes flexible bargaining adjustments.
+
+During checkout, local digital payments like GCash and Maya are processed using the PayMongo API.
+
+3. Receipt Generation and Communication (Updated)
+The digital system eliminates manual errors in receipt writing.
+
+Physical receipts can be printed via Bluetooth or Wi-Fi using the Android Print Framework.
+
+A QR Code Generator API adds unique QR codes to the receipts to verify authenticity and reopen sale records.
+
+Receipt PDF previews are hosted and managed using the Cloudinary Upload API.
+
+[NEW] Real-Time Receipt Sync: Instead of waiting for an email or SMS, as soon as a transaction is completed, Pusher immediately broadcasts the digital receipt data and transaction details directly to the connected admin dashboard or the owner's monitoring app via WebSockets.
+
+4. Business Intelligence and Reporting (Updated)
+The system generates instant reports on daily sales and tracks inventory movement.
+
+An admin dashboard uses Chart.js to visualize these sales trends.
+
+[NEW] Live Admin Alerts: Urgent low-stock alerts and end-of-day sales summaries are pushed instantly to the owner's screen using Pusher. This creates a live-feed experience on the dashboard, allowing the owner to see stock levels drop to critical thresholds the exact second a sale is made in the store, without relying on SMS delivery times.
