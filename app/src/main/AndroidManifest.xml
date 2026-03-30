@@ -27,6 +27,10 @@
             android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
 
         <activity
+            android:name=".presentation.ComposeDashboardActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".presentation.LoginActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />

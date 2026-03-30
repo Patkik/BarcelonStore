@@ -115,7 +115,7 @@ fun AuthScreen() {
                 Button(
                     onClick = {
                         if (isLogin) {
-                            val intent = Intent(context, MainActivity::class.java)
+                            val intent = Intent(context, ComposeDashboardActivity::class.java)
                             context.startActivity(intent)
                         } else {
                             // Dummy sign up logic
