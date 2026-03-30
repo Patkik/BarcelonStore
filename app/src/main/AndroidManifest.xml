@@ -22,6 +22,11 @@
         </activity>
 
         <activity
+            android:name=".presentation.ComposeAuthActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+
+        <activity
             android:name=".presentation.LoginActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
